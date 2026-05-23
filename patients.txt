@@ -1,0 +1,3 @@
+Patient,Mohamed,P001,mo_user,123,0155,25,Male,D001
+Patient,Sayed,P002,sa_user,456,0156,30,Male,D002
+Patient,Lila,P003,li_user,789,0157,22,Female,null

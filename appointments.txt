@@ -1,0 +1,4 @@
+Appointment,a001,D001,P001,28-11,05:30,Completed
+Appointment,a002,D001,P001,12-12,10:10,Confirmed
+Appointment,a004,D002,P002,05-10,01:00,Confirmed
+Appointment,a006,D001,P001,01-01,12:00,Cancelled
